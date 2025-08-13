@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b3bb6459f080a9a72a174a9148cf837c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b3bb6459f080a9a72a174a9148cf837c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b3bb6459f080a9a72a174a9148cf837c = L.map(
+                "map_b3bb6459f080a9a72a174a9148cf837c",
+                {
+                    center: [59.91, 10.75],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 4,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_024b22d4741f1fb2e3e79bbc111e49f1 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var marker_dbcb7838c0663209e5c8291f751253b4 = L.marker(
+                [59.908, 10.729],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_05de1fe0741023b8367f35fe29c35403 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_dbcb7838c0663209e5c8291f751253b4.setIcon(icon_05de1fe0741023b8367f35fe29c35403);
+        
+    
+        var popup_0c8c15bb9006a8776cca34d2c4b0f5b1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a8145c1ab418a8b6a4c49d10f06c38d4 = $(`<div id="html_a8145c1ab418a8b6a4c49d10f06c38d4" style="width: 100.0%; height: 100.0%;">Aker Brygge</div>`)[0];
+            popup_0c8c15bb9006a8776cca34d2c4b0f5b1.setContent(html_a8145c1ab418a8b6a4c49d10f06c38d4);
+        
+
+        marker_dbcb7838c0663209e5c8291f751253b4.bindPopup(popup_0c8c15bb9006a8776cca34d2c4b0f5b1)
+        ;
+
+        
+    
+    
+            var marker_ec5936324abda83bb3d0628ff6b8a747 = L.marker(
+                [59.905, 10.718],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_d392596d6e4ac0fa46e47d023b4e71c9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_ec5936324abda83bb3d0628ff6b8a747.setIcon(icon_d392596d6e4ac0fa46e47d023b4e71c9);
+        
+    
+        var popup_4a57b0a1ed40807e6d05e63974b0c21d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8992920147c9033e96f3690688d7030c = $(`<div id="html_8992920147c9033e96f3690688d7030c" style="width: 100.0%; height: 100.0%;">Tjuvholmen</div>`)[0];
+            popup_4a57b0a1ed40807e6d05e63974b0c21d.setContent(html_8992920147c9033e96f3690688d7030c);
+        
+
+        marker_ec5936324abda83bb3d0628ff6b8a747.bindPopup(popup_4a57b0a1ed40807e6d05e63974b0c21d)
+        ;
+
+        
+    
+    
+            var marker_0f99d4ec622b2088d72332f302da2399 = L.marker(
+                [59.907, 10.739],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_2da8b1200c4ac73687fdbd27e17908d5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_0f99d4ec622b2088d72332f302da2399.setIcon(icon_2da8b1200c4ac73687fdbd27e17908d5);
+        
+    
+        var popup_00e3fcbf5cd66c6c9e04e28d3ee636c6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0eca5eb3eff3a0d45c349314027159c8 = $(`<div id="html_0eca5eb3eff3a0d45c349314027159c8" style="width: 100.0%; height: 100.0%;">Fortaleza Akershus</div>`)[0];
+            popup_00e3fcbf5cd66c6c9e04e28d3ee636c6.setContent(html_0eca5eb3eff3a0d45c349314027159c8);
+        
+
+        marker_0f99d4ec622b2088d72332f302da2399.bindPopup(popup_00e3fcbf5cd66c6c9e04e28d3ee636c6)
+        ;
+
+        
+    
+    
+            var marker_09adeb2dd7f5e59e0e6a4b7647878369 = L.marker(
+                [59.907, 10.753],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_50255fc820811cd6507507eaf22f6269 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_09adeb2dd7f5e59e0e6a4b7647878369.setIcon(icon_50255fc820811cd6507507eaf22f6269);
+        
+    
+        var popup_e0d318b7c047fb757976535563604fdd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dbac8b10e2f1c306c7672854d11574ba = $(`<div id="html_dbac8b10e2f1c306c7672854d11574ba" style="width: 100.0%; height: 100.0%;">Opera House</div>`)[0];
+            popup_e0d318b7c047fb757976535563604fdd.setContent(html_dbac8b10e2f1c306c7672854d11574ba);
+        
+
+        marker_09adeb2dd7f5e59e0e6a4b7647878369.bindPopup(popup_e0d318b7c047fb757976535563604fdd)
+        ;
+
+        
+    
+    
+            var marker_20bcc54a145cec4ef4114dce54f18b95 = L.marker(
+                [59.927, 10.714],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_cfd143cea243120796ed254a5c9445f7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_20bcc54a145cec4ef4114dce54f18b95.setIcon(icon_cfd143cea243120796ed254a5c9445f7);
+        
+    
+        var popup_89a7ef921c8f3f7a277dea12679221ee = L.popup({"maxWidth": "100%"});
+
+        
+            var html_adca5265d727c04be6fdb589c20d55d6 = $(`<div id="html_adca5265d727c04be6fdb589c20d55d6" style="width: 100.0%; height: 100.0%;">Parque Vigeland</div>`)[0];
+            popup_89a7ef921c8f3f7a277dea12679221ee.setContent(html_adca5265d727c04be6fdb589c20d55d6);
+        
+
+        marker_20bcc54a145cec4ef4114dce54f18b95.bindPopup(popup_89a7ef921c8f3f7a277dea12679221ee)
+        ;
+
+        
+    
+    
+            var marker_68d53fa08b4f5c155b554b7cb3d656c2 = L.marker(
+                [59.906, 10.686],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_ed6a01d467778d3fb0b5de25f792cbf5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_68d53fa08b4f5c155b554b7cb3d656c2.setIcon(icon_ed6a01d467778d3fb0b5de25f792cbf5);
+        
+    
+        var popup_c8d41f8f49709dfa05c94eaad0bb92a6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1f16dc38742d1e9c32e6941891cf364d = $(`<div id="html_1f16dc38742d1e9c32e6941891cf364d" style="width: 100.0%; height: 100.0%;">Museu dos Vikings</div>`)[0];
+            popup_c8d41f8f49709dfa05c94eaad0bb92a6.setContent(html_1f16dc38742d1e9c32e6941891cf364d);
+        
+
+        marker_68d53fa08b4f5c155b554b7cb3d656c2.bindPopup(popup_c8d41f8f49709dfa05c94eaad0bb92a6)
+        ;
+
+        
+    
+    
+            var marker_18831d0955ecef6fdf8d29fd1e2afba2 = L.marker(
+                [59.964, 10.668],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_4afb2a659c1a1a42eef3ff273bb9d197 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_18831d0955ecef6fdf8d29fd1e2afba2.setIcon(icon_4afb2a659c1a1a42eef3ff273bb9d197);
+        
+    
+        var popup_6675268c253913d7d2fe759640cbdc83 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_37d4e6e4782f071cf1a2f05bd88a23b1 = $(`<div id="html_37d4e6e4782f071cf1a2f05bd88a23b1" style="width: 100.0%; height: 100.0%;">Lago Sognsvann</div>`)[0];
+            popup_6675268c253913d7d2fe759640cbdc83.setContent(html_37d4e6e4782f071cf1a2f05bd88a23b1);
+        
+
+        marker_18831d0955ecef6fdf8d29fd1e2afba2.bindPopup(popup_6675268c253913d7d2fe759640cbdc83)
+        ;
+
+        
+    
+    
+            var marker_93cd345a92f8168dcdd8a361b42b1465 = L.marker(
+                [59.963, 10.666],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_8aa6833055fe9344b083c1287cb82d3c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_93cd345a92f8168dcdd8a361b42b1465.setIcon(icon_8aa6833055fe9344b083c1287cb82d3c);
+        
+    
+        var popup_418c7f540f8c4d67611b55081068c7ef = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5a1bad8eebbebbeea6a14ba5f4b8d829 = $(`<div id="html_5a1bad8eebbebbeea6a14ba5f4b8d829" style="width: 100.0%; height: 100.0%;">Holmenkollen Ski Museum</div>`)[0];
+            popup_418c7f540f8c4d67611b55081068c7ef.setContent(html_5a1bad8eebbebbeea6a14ba5f4b8d829);
+        
+
+        marker_93cd345a92f8168dcdd8a361b42b1465.bindPopup(popup_418c7f540f8c4d67611b55081068c7ef)
+        ;
+
+        
+    
+    
+            var marker_298381e8b0a3cfe4151559bcb16ee8ca = L.marker(
+                [59.327, 18.073],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_eebebaf6cb23f145c9be07628f3c6b7f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_298381e8b0a3cfe4151559bcb16ee8ca.setIcon(icon_eebebaf6cb23f145c9be07628f3c6b7f);
+        
+    
+        var popup_b4cbf5f5f3dd388ebfd8f6b9b52ee6c7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7ca7734437d0040b4c00e40bf3cd172d = $(`<div id="html_7ca7734437d0040b4c00e40bf3cd172d" style="width: 100.0%; height: 100.0%;">Gamla Stan</div>`)[0];
+            popup_b4cbf5f5f3dd388ebfd8f6b9b52ee6c7.setContent(html_7ca7734437d0040b4c00e40bf3cd172d);
+        
+
+        marker_298381e8b0a3cfe4151559bcb16ee8ca.bindPopup(popup_b4cbf5f5f3dd388ebfd8f6b9b52ee6c7)
+        ;
+
+        
+    
+    
+            var marker_cb22a21db78a737ab9e19b4bb175367c = L.marker(
+                [59.326, 18.073],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_67c637d2d1e1c021549bc477f035da1e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_cb22a21db78a737ab9e19b4bb175367c.setIcon(icon_67c637d2d1e1c021549bc477f035da1e);
+        
+    
+        var popup_f3008388945ec6a02c08a6c88270fd55 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a08d60da3a9f9b35e63853701973c1b4 = $(`<div id="html_a08d60da3a9f9b35e63853701973c1b4" style="width: 100.0%; height: 100.0%;">Palácio Real</div>`)[0];
+            popup_f3008388945ec6a02c08a6c88270fd55.setContent(html_a08d60da3a9f9b35e63853701973c1b4);
+        
+
+        marker_cb22a21db78a737ab9e19b4bb175367c.bindPopup(popup_f3008388945ec6a02c08a6c88270fd55)
+        ;
+
+        
+    
+    
+            var marker_de3cc3bd06cc85041b25aadcb86b7b32 = L.marker(
+                [59.327, 18.091],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_6253d0abba8df13b89c313a810481e7c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_de3cc3bd06cc85041b25aadcb86b7b32.setIcon(icon_6253d0abba8df13b89c313a810481e7c);
+        
+    
+        var popup_7a187c944d14688e2be76b23e6bdb995 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed817088b15719d8c6544e2785a2a170 = $(`<div id="html_ed817088b15719d8c6544e2785a2a170" style="width: 100.0%; height: 100.0%;">Museu Vasa</div>`)[0];
+            popup_7a187c944d14688e2be76b23e6bdb995.setContent(html_ed817088b15719d8c6544e2785a2a170);
+        
+
+        marker_de3cc3bd06cc85041b25aadcb86b7b32.bindPopup(popup_7a187c944d14688e2be76b23e6bdb995)
+        ;
+
+        
+    
+    
+            var marker_57b193a41b1f8bdbff30ee69c969b8bf = L.marker(
+                [59.327, 18.102],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_236d3c529371a30f69d01b9391b9b8dc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_57b193a41b1f8bdbff30ee69c969b8bf.setIcon(icon_236d3c529371a30f69d01b9391b9b8dc);
+        
+    
+        var popup_b3cd8a9c602100c38ea45363feb1a257 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9efb574b5249b6f4a493a2c6abea3286 = $(`<div id="html_9efb574b5249b6f4a493a2c6abea3286" style="width: 100.0%; height: 100.0%;">Djurgården</div>`)[0];
+            popup_b3cd8a9c602100c38ea45363feb1a257.setContent(html_9efb574b5249b6f4a493a2c6abea3286);
+        
+
+        marker_57b193a41b1f8bdbff30ee69c969b8bf.bindPopup(popup_b3cd8a9c602100c38ea45363feb1a257)
+        ;
+
+        
+    
+    
+            var marker_6145b4bc8f0923d635556f3db3768c08 = L.marker(
+                [59.318, 18.057],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_80548b8a083aa1734c29a3fa2f0c331b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_6145b4bc8f0923d635556f3db3768c08.setIcon(icon_80548b8a083aa1734c29a3fa2f0c331b);
+        
+    
+        var popup_a2ae5a78ae5746812a87a9f17018074d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0bc5de8a80ccedc1551ec6a4c134bb00 = $(`<div id="html_0bc5de8a80ccedc1551ec6a4c134bb00" style="width: 100.0%; height: 100.0%;">Monteliusvägen</div>`)[0];
+            popup_a2ae5a78ae5746812a87a9f17018074d.setContent(html_0bc5de8a80ccedc1551ec6a4c134bb00);
+        
+
+        marker_6145b4bc8f0923d635556f3db3768c08.bindPopup(popup_a2ae5a78ae5746812a87a9f17018074d)
+        ;
+
+        
+    
+    
+            var marker_846a0a90723b079d80a76326f8539bfb = L.marker(
+                [59.317, 18.064],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_be867d374f2375e3553eebb7fbc1cce7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_846a0a90723b079d80a76326f8539bfb.setIcon(icon_be867d374f2375e3553eebb7fbc1cce7);
+        
+    
+        var popup_05f02e39da79b93cdb9e72ad0c19ea15 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_805039a5915e4407c228105870d24bb8 = $(`<div id="html_805039a5915e4407c228105870d24bb8" style="width: 100.0%; height: 100.0%;">Södermalm</div>`)[0];
+            popup_05f02e39da79b93cdb9e72ad0c19ea15.setContent(html_805039a5915e4407c228105870d24bb8);
+        
+
+        marker_846a0a90723b079d80a76326f8539bfb.bindPopup(popup_05f02e39da79b93cdb9e72ad0c19ea15)
+        ;
+
+        
+    
+    
+            var marker_0e1b64bda4af5573161bc5649be74035 = L.marker(
+                [59.323, 18.084],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_4e6aed021485e76f5535d99d338f2fb1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_0e1b64bda4af5573161bc5649be74035.setIcon(icon_4e6aed021485e76f5535d99d338f2fb1);
+        
+    
+        var popup_28e3add7a8b5a1f7c88cf3fe0fae58ff = L.popup({"maxWidth": "100%"});
+
+        
+            var html_296d8f6d41c02a5cee4ac2ae5a3de6c2 = $(`<div id="html_296d8f6d41c02a5cee4ac2ae5a3de6c2" style="width: 100.0%; height: 100.0%;">ABBA The Museum</div>`)[0];
+            popup_28e3add7a8b5a1f7c88cf3fe0fae58ff.setContent(html_296d8f6d41c02a5cee4ac2ae5a3de6c2);
+        
+
+        marker_0e1b64bda4af5573161bc5649be74035.bindPopup(popup_28e3add7a8b5a1f7c88cf3fe0fae58ff)
+        ;
+
+        
+    
+    
+            var marker_5306e2c7159e50a8ee2dfb0bcebbc297 = L.marker(
+                [59.318, 18.088],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_b1f4f2f6bba0fa8241d57d2e2dc02183 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5306e2c7159e50a8ee2dfb0bcebbc297.setIcon(icon_b1f4f2f6bba0fa8241d57d2e2dc02183);
+        
+    
+        var popup_a194b0094728bf299f6c2e4ff4b6fc30 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aa8b7c892f40f7b08114c2aedcc01882 = $(`<div id="html_aa8b7c892f40f7b08114c2aedcc01882" style="width: 100.0%; height: 100.0%;">Fotografiska</div>`)[0];
+            popup_a194b0094728bf299f6c2e4ff4b6fc30.setContent(html_aa8b7c892f40f7b08114c2aedcc01882);
+        
+
+        marker_5306e2c7159e50a8ee2dfb0bcebbc297.bindPopup(popup_a194b0094728bf299f6c2e4ff4b6fc30)
+        ;
+
+        
+    
+    
+            var marker_0c9c3451fc65d10afc81020ca682cc48 = L.marker(
+                [55.679, 12.59],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_190a998f22f0004fbfae58f2ff15370e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_0c9c3451fc65d10afc81020ca682cc48.setIcon(icon_190a998f22f0004fbfae58f2ff15370e);
+        
+    
+        var popup_bf3245c3efa395db420a2ffbfbaff2b7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_387adedb2afd67f8623b41de7e950b5e = $(`<div id="html_387adedb2afd67f8623b41de7e950b5e" style="width: 100.0%; height: 100.0%;">Nyhavn</div>`)[0];
+            popup_bf3245c3efa395db420a2ffbfbaff2b7.setContent(html_387adedb2afd67f8623b41de7e950b5e);
+        
+
+        marker_0c9c3451fc65d10afc81020ca682cc48.bindPopup(popup_bf3245c3efa395db420a2ffbfbaff2b7)
+        ;
+
+        
+    
+    
+            var marker_b4efbecce106878aa356fdef1456a503 = L.marker(
+                [55.692, 12.599],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_460f5ff309e474f4c16d4cac789a36ed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b4efbecce106878aa356fdef1456a503.setIcon(icon_460f5ff309e474f4c16d4cac789a36ed);
+        
+    
+        var popup_22e6ed2e20c49e627cb84eab39041d5c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_11e9071510069d5f3df283dd5c579257 = $(`<div id="html_11e9071510069d5f3df283dd5c579257" style="width: 100.0%; height: 100.0%;">The Little Mermaid</div>`)[0];
+            popup_22e6ed2e20c49e627cb84eab39041d5c.setContent(html_11e9071510069d5f3df283dd5c579257);
+        
+
+        marker_b4efbecce106878aa356fdef1456a503.bindPopup(popup_22e6ed2e20c49e627cb84eab39041d5c)
+        ;
+
+        
+    
+    
+            var marker_8bb891eadb8aa0bb49e90d6ace2c9d8d = L.marker(
+                [55.673, 12.568],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_e5324952f6a980d91941d584973ee2ec = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8bb891eadb8aa0bb49e90d6ace2c9d8d.setIcon(icon_e5324952f6a980d91941d584973ee2ec);
+        
+    
+        var popup_ecdf0b5c2c6b0d8724da2a7375e65ebf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c805c21822b6d45e6081974ce44b07d5 = $(`<div id="html_c805c21822b6d45e6081974ce44b07d5" style="width: 100.0%; height: 100.0%;">Tivoli Gardens</div>`)[0];
+            popup_ecdf0b5c2c6b0d8724da2a7375e65ebf.setContent(html_c805c21822b6d45e6081974ce44b07d5);
+        
+
+        marker_8bb891eadb8aa0bb49e90d6ace2c9d8d.bindPopup(popup_ecdf0b5c2c6b0d8724da2a7375e65ebf)
+        ;
+
+        
+    
+    
+            var marker_86e0445c21a70750a59e06542dcbfe0a = L.marker(
+                [55.676, 12.568],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_b38f80211535c68aa18d3cc8df34dee3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_86e0445c21a70750a59e06542dcbfe0a.setIcon(icon_b38f80211535c68aa18d3cc8df34dee3);
+        
+    
+        var popup_b64c75333cba4d20d346977ecd8d7363 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8e5f1845d135d90bc1a62905953c6867 = $(`<div id="html_8e5f1845d135d90bc1a62905953c6867" style="width: 100.0%; height: 100.0%;">Strøget</div>`)[0];
+            popup_b64c75333cba4d20d346977ecd8d7363.setContent(html_8e5f1845d135d90bc1a62905953c6867);
+        
+
+        marker_86e0445c21a70750a59e06542dcbfe0a.bindPopup(popup_b64c75333cba4d20d346977ecd8d7363)
+        ;
+
+        
+    
+    
+            var marker_9063340299b00ded266e9717ef09217e = L.marker(
+                [55.673, 12.572],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_812879cb931453f116adfa1e10759bfa = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9063340299b00ded266e9717ef09217e.setIcon(icon_812879cb931453f116adfa1e10759bfa);
+        
+    
+        var popup_05ea19ea1f19bc8144f2f07969e9c07a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a8062031c2b52dc4ad4678351e685043 = $(`<div id="html_a8062031c2b52dc4ad4678351e685043" style="width: 100.0%; height: 100.0%;">Prefeitura de Copenhagen</div>`)[0];
+            popup_05ea19ea1f19bc8144f2f07969e9c07a.setContent(html_a8062031c2b52dc4ad4678351e685043);
+        
+
+        marker_9063340299b00ded266e9717ef09217e.bindPopup(popup_05ea19ea1f19bc8144f2f07969e9c07a)
+        ;
+
+        
+    
+    
+            var marker_23d64b428fad915c9905a11421470641 = L.marker(
+                [55.674, 12.578],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_83a5c072c6efc158b9ba2c9b97e93e7d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_23d64b428fad915c9905a11421470641.setIcon(icon_83a5c072c6efc158b9ba2c9b97e93e7d);
+        
+    
+        var popup_d97ca70e364c26419d13da2aed05ae0c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_84acb1ccb44b345e34bebbc26eedb1b8 = $(`<div id="html_84acb1ccb44b345e34bebbc26eedb1b8" style="width: 100.0%; height: 100.0%;">Christianshavn</div>`)[0];
+            popup_d97ca70e364c26419d13da2aed05ae0c.setContent(html_84acb1ccb44b345e34bebbc26eedb1b8);
+        
+
+        marker_23d64b428fad915c9905a11421470641.bindPopup(popup_d97ca70e364c26419d13da2aed05ae0c)
+        ;
+
+        
+    
+    
+            var marker_59a7dfe8b77493dfa6b58e034566fb2f = L.marker(
+                [55.672, 12.593],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_af0839fea9dbed3316b4960cb1f616fe = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_59a7dfe8b77493dfa6b58e034566fb2f.setIcon(icon_af0839fea9dbed3316b4960cb1f616fe);
+        
+    
+        var popup_fda00501766b72c6686f0ccbcda0f1d4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4185f0cd05c36161c9d5e8aed4931a6e = $(`<div id="html_4185f0cd05c36161c9d5e8aed4931a6e" style="width: 100.0%; height: 100.0%;">Church of Our Saviour</div>`)[0];
+            popup_fda00501766b72c6686f0ccbcda0f1d4.setContent(html_4185f0cd05c36161c9d5e8aed4931a6e);
+        
+
+        marker_59a7dfe8b77493dfa6b58e034566fb2f.bindPopup(popup_fda00501766b72c6686f0ccbcda0f1d4)
+        ;
+
+        
+    
+    
+            var marker_021b1096b67f4a8b70704bc2f7ae2dc1 = L.marker(
+                [55.686, 12.566],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_eb372ed3a3b21edb912e08d2327a6eca = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_021b1096b67f4a8b70704bc2f7ae2dc1.setIcon(icon_eb372ed3a3b21edb912e08d2327a6eca);
+        
+    
+        var popup_5fff3321cc957023420a1ed50167ab7d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5c68c04ee7e2af69b98af9b39f4198f8 = $(`<div id="html_5c68c04ee7e2af69b98af9b39f4198f8" style="width: 100.0%; height: 100.0%;">Lago Sortedams</div>`)[0];
+            popup_5fff3321cc957023420a1ed50167ab7d.setContent(html_5c68c04ee7e2af69b98af9b39f4198f8);
+        
+
+        marker_021b1096b67f4a8b70704bc2f7ae2dc1.bindPopup(popup_5fff3321cc957023420a1ed50167ab7d)
+        ;
+
+        
+    
+    
+            var marker_238c31c07a3801dc67e233dd445a7c36 = L.marker(
+                [55.686, 12.559],
+                {}
+            ).addTo(map_b3bb6459f080a9a72a174a9148cf837c);
+        
+    
+            var icon_a8f71be08c8c5877f3a7ef5d07af177b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_238c31c07a3801dc67e233dd445a7c36.setIcon(icon_a8f71be08c8c5877f3a7ef5d07af177b);
+        
+    
+        var popup_79dcf712ef4017db18ec69ab97d3e4e6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0616bbd7eba8a0dbfd131043e3abef5e = $(`<div id="html_0616bbd7eba8a0dbfd131043e3abef5e" style="width: 100.0%; height: 100.0%;">Lago Peblinge</div>`)[0];
+            popup_79dcf712ef4017db18ec69ab97d3e4e6.setContent(html_0616bbd7eba8a0dbfd131043e3abef5e);
+        
+
+        marker_238c31c07a3801dc67e233dd445a7c36.bindPopup(popup_79dcf712ef4017db18ec69ab97d3e4e6)
+        ;
+
+        
+    
+</script>
+</html>
